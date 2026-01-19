@@ -1,14 +1,19 @@
 def add(a, b):
     return a + b
 
+def subtract(a, b):
+    return a - b
+
+
 while True:
-    print("Calculator - Add numbers")
     try:
         num1 = float(input("Enter first number: "))
+        op = input("Enter operation (+, -, *, /): ")
         num2 = float(input("Enter second number: "))
     except ValueError:
-        print("Invalid input.2")
+        print("Invalid input!")
         break
 
-    result = add(num1, num2)
-    print("Result:", result)
+    if op == "+":
+        result = add(num1, num2)
+        print("Result:", result)
