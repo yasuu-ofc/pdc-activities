@@ -4,6 +4,8 @@ def add(a, b):
 def subtract(a, b):
     return a - b
 
+def multiply(a, b):
+    return a * b
 
 while True:
     try:
@@ -16,4 +18,14 @@ while True:
 
     if op == "+":
         result = add(num1, num2)
-        print("Result:", result)
+    elif op == "-":
+        result = subtract(num1, num2)
+    elif op == "*":
+        result = multiply(num1, num2)
+    elif op == "/":
+        result = divide(num1, num2)
+    else:
+        print("Invalid operation")
+        continue
+
+    print("Result:", result)
